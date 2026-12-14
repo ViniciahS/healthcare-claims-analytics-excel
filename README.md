@@ -1,70 +1,71 @@
-# Healthcare Claims Analytics – Excel Portfolio Project
+
+# Healthcare Claims Analytics | Excel Portfolio Project
 
 ## Project Overview
 
-This project analyzes 750 synthetic healthcare claims to identify patterns in claim costs, reimbursement, utilization, processing, and denials.
+Analyzed 750 synthetic healthcare claims from January 2025 through July 2026 to evaluate revenue cycle performance, reimbursement outcomes, and claim denial trends.
 
-Using Microsoft Excel, I transformed claims-level data into actionable business insights through data validation, PivotTables, calculated metrics, PivotCharts, and an executive-style dashboard.
+Developed an executive dashboard using Microsoft Excel to communicate key performance indicators, identify operational improvement opportunities, and support data-driven decision-making.
 
-## Business Questions
-
-The analysis explored questions including:
-
-- What are the total billed, allowed, and paid amounts?
-- What percentage of claims are denied?
-- Which claim types have the highest denial rates?
-- Which claim types account for the greatest healthcare spending?
-- Which health plans and providers demonstrate notable claim patterns?
-- How long does claim processing take by claim status?
-- Which diagnosis categories drive the most paid costs?
-- How much of the allowed amount is ultimately paid?
-
-## Tools & Excel Skills
-
-- Microsoft Excel
-- PivotTables
-- PivotCharts
-- Calculated metrics and formulas
-- Data validation and quality checks
-- Healthcare claims analysis
-- KPI development
-- Dashboard design
-- Business insight generation
-
-## Dashboard
+## Dashboard Preview
 
 ![Healthcare Claims Analytics Dashboard](Healthcare_Claims_Dashboard.png)
 
+## Business Objectives
+
+- Evaluate overall claim and financial performance.
+- Identify insurance plans and service types with elevated denial rates.
+- Analyze monthly claim volume and denial trends.
+- Compare billed, allowed, and paid amounts.
+- Develop actionable recommendations for revenue cycle improvement.
+
+## Tools & Technical Skills
+
+- Microsoft Excel
+- Data cleaning and standardization
+- Data validation and quality assurance
+- PivotTables and Excel formulas
+- KPI reporting
+- Data visualization
+- Trend analysis
+- Executive dashboard development
+
+## Key Performance Indicators
+
+| Metric | Result |
+|---|---:|
+| Total Claims | 750 |
+| Total Billed | $1,682,278.46 |
+| Total Allowed | $1,145,861.61 |
+| Total Paid | $813,977.76 |
+| Denied Claims | 85 |
+| Overall Denial Rate | 11.33% |
+
 ## Key Findings
 
-- 82.5% of claims were paid, while 11.3% were denied and 6.1% remained pending.
-- Emergency claims had the highest denial rate at 12.79%, followed closely by Professional claims at 12.41% and Facility claims at 12.33%.
-- Facility claims represented the largest billed amount among paid-status claims at approximately $792K, substantially higher than Emergency ($282K) and Outpatient ($207K).
-- Total billed charges were approximately $1.68M, compared with $1.15M allowed and $814K ultimately paid, demonstrating a substantial reduction from billed to reimbursed amounts.
-- Approximately 71% of allowed dollars were ultimately paid.
+- EPO plans recorded the highest denial rate at 16.00%, compared to PPO plans at 7.79%.
+- Emergency services had the highest denial rate at 12.79%, while outpatient services had the lowest at 6.67%.
+- The monthly denial rate peaked at 23.40% in January 2026 before declining to 4.55% in March 2026.
+- Total allowed amounts exceeded paid amounts by $331,883.85, indicating an area for further financial investigation.
 
-## Dataset
+## Business Recommendations
 
-The project uses a synthetic healthcare claims dataset containing 750 claim records. Fields include patient demographics, plan type, claim type, provider, diagnosis information, service dates, claim status, billed amount, allowed amount, paid amount, and member cost.
+- Establish monthly denial rate monitoring.
+- Evaluate plan-specific eligibility and prior authorization requirements.
+- Conduct targeted audits of emergency service claims.
+- Investigate significant fluctuations in monthly denial rates.
+- Reconcile allowed and paid amounts to identify reimbursement discrepancies.
 
-Synthetic data was used for educational and portfolio purposes and does not contain real patient information.
+## Analysis Limitations
 
-## Project Workflow
+This project uses synthetic healthcare claims data. Denial reason codes were unavailable, limiting root cause analysis. Differences between allowed and paid amounts do not necessarily represent lost revenue.
 
-1. Reviewed claims data for missing values, inconsistencies, and quality issues.
-2. Validated key fields before analysis.
-3. Used PivotTables and Excel calculations to answer healthcare business questions.
-4. Analyzed claim costs, reimbursement, utilization, processing time, and denial patterns.
-5. Created KPI metrics and PivotCharts.
-6. Developed a healthcare claims analytics dashboard.
-7. Summarized findings into business-focused insights.
+## Download the Excel Workbook
 
-## Repository Contents
+[Healthcare Claims Analytics Project](Healthcare_Claims_Analytics_Excel_Project.xlsx)
 
-- `Healthcare_Claims_Analytics_Excel_Project.xlsx` – Complete Excel analysis and dashboard.
-- `Healthcare_Claims_Dashboard.png` – Dashboard preview.
-- `README.md` – Project documentation.
+## Author
 
-## Skills Demonstrated
+Viniciah St. Julien
 
-This project demonstrates my ability to use Excel to analyze healthcare claims data, evaluate financial and operational performance, identify trends and cost drivers, communicate findings through data visualization, and translate analytical results into business insights.
+Healthcare Benefits Coordinator | Aspiring Healthcare Data Analyst
